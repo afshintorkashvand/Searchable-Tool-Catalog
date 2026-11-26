@@ -1,0 +1,73 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Vazirmatn", sans-serif;
+}
+
+ul li {
+    list-style: none;
+}
+
+.main {
+    background-color: #ebdec0;
+    margin: 0 auto;
+    max-width: 700px;
+    padding: 50px;
+    margin-top: 50px;
+}
+
+.description {
+    color: #929190;
+}
+
+.searchInput {
+    padding: 10px;
+    background-color: #fffdf8;
+    border: 1px solid #e7e2d9;
+    border-radius: 10px;
+    margin-bottom: 15px;
+
+    input {
+        width: 100%;
+        padding: 8px;
+        margin-top: 5px;
+        border: 1px solid #cac9c7;
+        border-radius: 4px;
+    }
+}
+
+.listTool {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.parrentLi {
+    display: flex;
+    justify-content: space-between;
+    background-color: #fffdf8;
+    border-radius: 10px;
+    padding: 10px;
+
+}
+
+.tagGreen {
+    padding: 3px;
+    color: #10832c;
+    background-color: #57dd78;
+    border-radius: 4px;
+}
+
+.tagRed {
+    padding: 3px;
+    border-radius: 4px;
+    background-color: #ee6d6d;
+    color: #d41111;
+}
+
+.card {
+    padding: 10px;
+    border-radius: 10px;
+    background-color: #fffdf8;
+}
